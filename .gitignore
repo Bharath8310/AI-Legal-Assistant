@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Virtual env
+venv/
+env/
+
+# OS files
+.DS_Store
+
+# FAISS index (rebuild later)
+rag/index/faiss.index
+
+# Optional: large PDFs (recommended)
+rag/corpus/*.pdf
